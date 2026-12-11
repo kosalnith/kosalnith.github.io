@@ -355,7 +355,34 @@ const publicationsData = [
 
   // ══ Book Chapters (2) ════════════════════════════════════════
 
-  { title: "Cambodian Cassava: An Analysis on Production, Productivity, and Gender Impacts",
+  { title: "Cambodia’s Muted Tax Revenue Will Hurt Human Capital Investments",
+    ogImage: "https://kosalnith.github.io/static/img/og/cambodian-cassava-an-analysis-on-production-productivity-and-gender-impacts.png",
+    authors: "Kosal Nith", date: "Dec 2026",
+    outlet: "Signals of Change 2027: Foresight by Young Cambodian Scholars",
+    zoteroType: "bookSection",
+    chapterNum: "1",
+    editor: "",
+    editorRole: "",
+    publisher: "Future Forum",
+    pubCity: "Phnom Penh",
+    month: "15-18,",
+    year_pub: "2026",
+    type: "chapters", year: "2026", oa: true, lang: "en",
+    breadcrumb: "Book chapter › Research › peer-review",
+    abstract: "In 2027, tax revenue is expected to come from manufacturing, hotels, food services, retail, and transport, while construction and real estate are expected to remain weak. According to the Government Financial Statistics data, the national tax revenue is expected to grow to 27,821 billion riel (US$6.95 billion). This estimation is projected using a year-on year growth approach: the average YoY growth rate of monthly tax collections observed between 2022 and 2026 (7.75%) is applied uniformly to each month of 2026, using actual revenue generated from January to July, and estimates for the rest of the year to derive the corresponding monthly tax income in 2027.",
+    keywords: ["Fiscal Policy","Taxation","Development","Inequality","Cambodia"],
+    kwStrength: ["full","full","full","half","none"],
+    sdgs: ["SDG 16 - Peace, Justice and Strong Institutions","SDG 10 - Reduced Inequalities","SDG 8 - Decent Work and Economic Growth"],
+    link: "https://www.futureforum.asia/signals-of-change-2027",
+   resources: [
+      { label: "Paper", url: "research/papers/fiscalPolicy_2026.pdf", icon: "fa-file-pdf" },
+    ],
+    figures: [
+      
+    ] },
+
+
+    { title: "Cambodian Cassava: An Analysis on Production, Productivity, and Gender Impacts",
     ogImage: "https://kosalnith.github.io/static/img/og/cambodian-cassava-an-analysis-on-production-productivity-and-gender-impacts.png",
     authors: "Kosal Nith & Yuki Kanayama", date: "Oct 2025",
     outlet: "Navigating Through Crisis: Socio-Economic Impact of COVID-19 in the Mekong Delta Countries",
